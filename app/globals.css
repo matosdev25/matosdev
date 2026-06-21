@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Anton";
+  --font-sans: "Inter";
+  --font-mono: "Space Mono";
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f2f0eb;
+  color: #11100e;
+  font-family: var(--font-sans), sans-serif;
+}
+
+.construction-page {
+  background-color: #f2f0eb;
+  background-image: var(--matosdev-mobile-bg);
+  background-position: center top;
+  background-repeat: repeat-y;
+  background-size: 100% auto;
+}
+
+@media (min-width: 768px) {
+  .construction-page {
+    background-image: var(--matosdev-desktop-bg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #e3262f;
+  color: #f2f0eb;
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.18;
+  mix-blend-mode: multiply;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(17, 16, 14, 0.14) 0 1px, transparent 1px),
+    radial-gradient(circle at 70% 60%, rgba(17, 16, 14, 0.1) 0 1px, transparent 1px);
+  background-size: 13px 17px, 19px 23px;
+}
+
+.fine-grid {
+  background-image:
+    linear-gradient(rgba(17, 16, 14, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(17, 16, 14, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.hero-grid {
+  background-color: #f2f0eb;
+  background-image:
+    linear-gradient(rgba(17, 16, 14, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(17, 16, 14, 0.018) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.font-display {
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: -0.03em;
+  line-height: 0.88;
+  text-transform: uppercase;
+}
+
+.font-sans-ui {
+  font-family: var(--font-sans), Arial, sans-serif;
+}
+
+.font-tech {
+  font-family: var(--font-mono), monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.barcode {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #11100e 0 2px,
+      transparent 2px 4px,
+      #11100e 4px 7px,
+      transparent 7px 11px,
+      #11100e 11px 12px,
+      transparent 12px 16px
+    );
+}
+
+.marquee-track {
+  animation: marquee 22s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
