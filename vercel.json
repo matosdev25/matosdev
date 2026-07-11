@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/yappy",
+      "destination": "https://link.yappy.com.pa/stc/uNO4v8xiFkEHFIk7kOQ4ShSk16Vdr9BZvaim7nGhYrA%3D",
+      "permanent": false
+    }
+  ]
+}
