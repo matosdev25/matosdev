@@ -1,196 +1,119 @@
-# AGENTS.md - MatosDev Pagina Web
+# MATOSDEV — Engineering Rules
 
-## Contexto del proyecto
+## Token Efficiency
 
-Este proyecto es la pagina web oficial de **MatosDev**, un estudio digital con estetica **streetwear / street-tech / editorial / premium**.
+- Priorizar el mínimo consumo de tokens sin sacrificar calidad.
+- Inspeccionar únicamente archivos relevantes.
+- Utilizar búsquedas específicas antes de leer archivos completos.
+- Evitar lecturas, auditorías y validaciones redundantes.
+- No generar documentación innecesaria.
+- No incluir código completo en las respuestas.
+- Resolver tareas directamente, sin narrar cada acción.
 
-La web no debe sentirse como una landing page generica de agencia. Debe sentirse como una marca digital con actitud, similar a una mezcla entre estudio creativo, marca urbana y portafolio premium.
+## Development
 
-## Identidad visual
+- Mantener Next.js, React, TypeScript y Tailwind CSS.
+- Reutilizar componentes y dependencias existentes.
+- Preferir soluciones nativas, simples y eficientes.
+- Evitar sobreingeniería y refactorizaciones fuera del alcance.
+- No instalar dependencias sin justificación técnica.
+- No modificar funcionalidades aprobadas innecesariamente.
 
-La direccion visual es:
+## Design
 
-* Fondo principal off-white / papel claro.
-* Negro como color dominante.
-* Rojo MatosDev como acento.
-* Estetica streetwear, editorial y tecnica.
-* Texturas sutiles tipo papel, grano, stickers, etiquetas, lineas tecnicas, grids suaves y detalles tipo barcode.
-* Nada de degradados SaaS genericos.
-* Nada de estilos corporativos basicos.
-* Nada de apariencia "template".
+- Preservar la identidad visual de MatosDev.
+- Mantener el diseño responsive aprobado.
+- No sustituir recursos gráficos oficiales.
+- Mantener la temática navideña desacoplada de la estructura permanente.
 
-## Colores base
+## Performance
 
-Usar estos colores como referencia:
+- Priorizar la experiencia móvil.
+- Minimizar JavaScript en el cliente.
+- Optimizar imágenes, fuentes y animaciones.
+- Realizar cambios basados en métricas, no suposiciones.
 
-* Fondo claro: `#f2f0eb` o similar.
-* Negro principal: `#0a0a0a`.
-* Gris texto: negro con opacidad 70-80%.
-* Rojo MatosDev: `#e32222` o similar.
-* Bordes: negro con baja opacidad.
+## Validation
 
-## Tipografia
+- Ejecutar únicamente las pruebas relevantes.
+- No repetir validaciones exitosas sin cambios que lo justifiquen.
+- Corregir errores introducidos por la tarea.
+- No desplegar sin autorización explícita.
 
-El sistema tipografico aprobado es:
+## Communication
 
-* Display / titulos grandes: **Anton**.
-* Sans / UI / textos generales: **Inter**.
-* Mono / tecnico / labels pequenos: **Space Mono**.
+- Responder en español.
+- Ser breve y directo.
+- Reportar únicamente cambios, resultados y bloqueos.
+- Utilizar un máximo de 150 palabras en los informes finales, salvo que la tarea requiera más detalle.
 
-Reglas:
+# MatosDev.xyz — Repository Instructions
 
-* Cargar las fuentes con `next/font/google` si el proyecto usa Next.js App Router.
-* Usar `--font-display` para Anton.
-* Usar `--font-sans` para Inter.
-* Usar `--font-mono` para Space Mono.
-* Crear o usar estas clases globales:
-  * `.font-display` para Anton.
-  * `.font-sans-ui` para Inter.
-  * `.font-tech` para Space Mono.
-* Anton debe usarse solo en titulos grandes y golpes visuales:
-  * MATOSDEV del hero.
-  * NO TEMPLATES / NO BASIC BRANDS.
-  * Titulos grandes del manifiesto.
-  * Titulo grande de proyectos propios.
-  * Nombres grandes de trabajos destacados.
-  * CTA final.
-* Inter es la fuente base del sitio y debe usarse para navbar, parrafos, descripciones, CTAs, cards, footer y textos generales.
-* Space Mono debe usarse solo para detalles tecnicos, labels, categorias y microtextos.
-* No usar fuentes externas adicionales para reemplazar este sistema.
+## Project
+MatosDev.xyz is the main website and digital platform of MatosDev, a creative development studio established in January 2026.
+This is a growing multi-page website, not a landing page: Work, Services, Studio, Lab, Resources, Start Project, Booking, Checkout and future client functionality.
 
-## Hero principal
+## Stack
+- Next.js 15 App Router, TypeScript, Vercel.
+- Server Components by default; Client Components only for interaction.
+- Existing Tailwind and CSS tokens; no unnecessary production dependencies.
 
-El hero debe respetar esta jerarquia:
+## Working style
+- Inspect the existing implementation; make the smallest coherent change.
+- Stay within scope. Do not refactor unrelated files or develop extra sections.
+- Reuse existing components, utilities and tokens.
+- Prefer CSS and native browser features for simple interactions.
+- Never invent brand/client assets or project information.
+- Founding year: 2026 (EST. 2026 or EST. JAN 2026).
 
-1. `MATOSDEV®`
-2. `DIGITAL STUDIO / STREET TECH` en rojo debajo del titulo.
-3. `NO TEMPLATES.`
-   `NO BASIC BRANDS.`
-4. Texto descriptivo.
-5. CTAs editoriales.
+## Context efficiency
+- Read only task-relevant files. Prefer targeted rg/import searches.
+- Avoid lockfiles, generated output, .next, build artifacts and large assets unless needed.
+- Do not reread understood files unless changed, or rewrite files for small edits.
+- Keep progress updates brief. Final: changed files, important decisions, validation.
+- Stop when the requested task is complete.
 
-Importante:
+## Design system
+Street Culture × Creative Development × Premium Software UI.
+Function first; controlled chaos; digital native; different, not difficult; motion has meaning.
+- Geist Sans; Geist Mono for metadata, system labels and code.
+- Signature Night: background #050505; surfaces #0B0B0B/#111111/#181818;
+  foreground #F5F5F5; muted #989898; subtle #656565; white border at 10%.
+- Red #FF3131 (hover #FF4A4A) is an accent, never a dominant background.
+- Success #49D17D; warning #FFB84D. Theme-specific adjustments are allowed for contrast.
+- Avoid generic SaaS visuals, excessive neon/glow, particles, needless cards,
+  giant gradients, clutter and generic stock assets.
+- Preserve approved composition and assets unless the task changes them.
 
-* No debe haber badge ni linea roja encima de `MATOSDEV`.
-* El hero debe iniciar visualmente con `MATOSDEV®`.
-* El subtitulo `DIGITAL STUDIO / STREET TECH` va debajo de `MATOSDEV`, en rojo, sin borde, sin fondo y sin linea arriba.
-* Los CTAs deben sentirse como enlaces editoriales, no botones grandes de landing.
+## Responsive and accessibility
+- Desktop 12 columns, tablet 6, mobile 4.
+- Recompose mobile; no horizontal overflow.
+- Semantic HTML, visible focus, keyboard support, touch targets around 44px.
+- Essential interactions cannot depend on hover.
+- Respect prefers-reduced-motion and usable contrast in both themes.
 
-## Imagen principal del hero
+## Internationalization
+- Spanish es and English en, with /es and /en locale-prefixed public routes.
+- i18n/config.ts owns locale validation, paths and initial language resolution.
+- app/(entry)/ redirects / using explicit cookie preference, then browser language.
+- messages/ contains typed dictionaries. Reusable components receive translated copy.
+- app/layout.tsx owns the only html/body document; middleware.ts supplies its validated route locale.
+- app/[locale]/ owns localized content and pages; every new public page supports both locales.
+- i18n/metadata.ts generates localized canonical and alternate URLs.
+- Language switching preserves the current route and explicit preference.
 
-La imagen principal del hero derecho debe usarse como asset completo:
+## Themes
+- light and night via html data-theme and semantic CSS tokens in app/globals.css.
+- Use --background, --foreground, surface, border and effect tokens; avoid hardcoded night colors.
+- Night is the signature presentation; Light is intentional, warm/editorial and fully usable.
+- lib/theme.ts owns the pre-paint script and preference cookie.
+- ThemeSwitcher persists explicit choice; first visit follows prefers-color-scheme.
+- Do not scatter theme ternaries through components.
 
-`/assets/matosdev/hero-street-tech.png`
-
-Reglas:
-
-* No reconstruir los stickers con CSS.
-* No duplicar etiquetas, barcodes o tapes encima de la imagen.
-* La imagen ya contiene el hombre de espalda, stickers y composicion visual.
-* Debe mostrarse grande, limpia y bien integrada en desktop.
-* En mobile debe aparecer debajo del texto principal.
-
-## Estructura de la homepage
-
-La homepage debe contener:
-
-1. Navbar
-2. Hero
-3. Barra cultural / marquee
-4. Manifiesto
-5. Servicios
-6. Proyectos propios
-7. Trabajos destacados
-8. CTA final
-9. Footer
-
-## Proyectos propios
-
-Incluir una seccion de proyectos propios con:
-
-### Monexity
-
-Link:
-`https://www.monexity-app.com/`
-
-Descripcion:
-Plataforma creada por MatosDev para ayudar a pequenos negocios a controlar ventas, gastos, cotizaciones, facturas PDF e inventario desde el celular, sin Excel ni enredos.
-
-### Vibe.X
-
-Link temporal:
-`#`
-
-Descripcion:
-Proyecto propio de MatosDev enfocado en crear experiencias digitales con identidad, comunidad y una vibra visual moderna.
-
-## Servicios principales
-
-Los servicios base son:
-
-* Web a medida.
-* E-commerce.
-* Branding digital.
-* Automatizacion.
-* Contenido digital.
-* Desarrollo a medida.
-
-## Navbar
-
-Reglas:
-
-* Debe permanecer fijo arriba al hacer scroll.
-* Mantener fondo off-white o ligeramente translucido.
-* Usar borde inferior fino.
-* Links en uppercase.
-* Hover sutil en rojo.
-* Selector ES / EN visual, sin funcionalidad obligatoria por ahora.
-
-## Estilo de componentes
-
-* Usar componentes reutilizables.
-* Usar arrays de data para servicios, proyectos y trabajos.
-* Mantener codigo limpio.
-* Evitar componentes innecesariamente complejos.
-* No agregar librerias sin necesidad.
-* Priorizar Tailwind CSS si el proyecto ya lo usa.
-
-## Responsive
-
-La web debe funcionar bien en:
-
-* Desktop.
-* Tablet.
-* Mobile.
-
-En mobile:
-
-* El hero debe apilarse.
-* El titulo `MATOSDEV` no debe romper el layout.
-* La imagen del hero debe verse completa o casi completa.
-* Los CTAs pueden apilarse si no caben bien.
-
-## Reglas de trabajo para Codex
-
-* No ejecutar `build`, `lint`, `test` ni screenshots salvo que el usuario lo pida explicitamente.
-* No hacer cambios fuera del alcance solicitado.
-* No reestructurar todo el proyecto sin permiso.
-* No cambiar textos aprobados sin necesidad.
-* No reemplazar imagenes aprobadas.
-* No inventar assets si ya existe un asset indicado.
-* Reportar siempre al final:
-  * Archivos creados.
-  * Archivos modificados.
-  * Resumen breve de cambios.
-
-## Prioridad actual
-
-La prioridad actual es lograr fidelidad visual con el mockup aprobado:
-
-* Estilo street-tech.
-* Tipografia correcta.
-* Hero limpio.
-* Imagen derecha integrada.
-* Navbar fijo.
-* Fondo claro, no demasiado oscuro.
-* Diseno de marca, no landing generica.
+## Validation
+- Run relevant checks for meaningful changes: npm run lint, npm run typecheck,
+  and npm run build when appropriate.
+- Verify locale/theme combinations and responsive behavior for UI changes.
+- Fix errors caused by the task; leave unrelated legacy issues alone unless blocking.
+- Report environmental blockers accurately; never claim checks passed without evidence.
+- legacy/ is an inactive snapshot, not application source.

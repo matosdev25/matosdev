@@ -1,38 +1,31 @@
 import type { Metadata } from "next";
-import { Anton, Inter, Space_Mono } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
+import { defaultLocale, documentLocaleScript } from "@/i18n/config";
+import { siteName, siteUrl } from "@/data/site";
+import { themeScript } from "@/lib/theme";
+import { siteSeason } from "@/lib/season";
 import "./globals.css";
 
-const anton = Anton({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-display"
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans"
-});
-
-const spaceMono = Space_Mono({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-mono"
-});
+const sans = Geist({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
+const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap", preload: false });
 
 export const metadata: Metadata = {
-  title: "MatosDev | Digital Studio / Street Tech",
-  description:
-    "MatosDev crea marcas digitales, sitios web, automatizaciones y productos propios con diseño, código y actitud."
+  metadataBase: new URL(siteUrl),
+  title: siteName,
+  icons: {
+    icon: [
+      { url: "/assets/matosdev/logos/matosdev-mdv-favicon-black.png", sizes: "48x48", type: "image/png", media: "(prefers-color-scheme: light)" },
+      { url: "/assets/matosdev/logos/matosdev-mdv-favicon-white.png", sizes: "48x48", type: "image/png", media: "(prefers-color-scheme: dark)" },
+    ],
+    apple: { url: "/assets/matosdev/logos/matosdev-mdv-apple-touch.png", sizes: "180x180" },
+  },
 };
 
-export default function RootLayout({
-  children
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
-      <body className={`${anton.variable} ${inter.variable} ${spaceMono.variable}`}>{children}</body>
+    <html lang={defaultLocale} data-theme="night" data-season={siteSeason} suppressHydrationWarning className={`${sans.variable} ${mono.variable}`}>
+      <head><script dangerouslySetInnerHTML={{ __html: documentLocaleScript + themeScript }} /></head>
+      <body>{children}</body>
     </html>
   );
 }

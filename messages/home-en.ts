@@ -1,0 +1,53 @@
+export const homeEn = {
+  building: { label: 'Currently building', title: "WHAT WE’RE\nBUILDING.", items: [
+    { name: 'Monexity', type: 'PRODUCT', status: 'LIVE', text: 'Sales, expenses, quotes and inventory. A simpler way to run a small business from your phone.' },
+    { name: 'MatosDev.xyz', type: 'INTERNAL', status: 'BUILDING', text: 'Our own space for the work, the experiments and everything that comes next.' },
+    { name: 'MatosDev Automation', type: 'INTERNAL SYSTEM', status: 'ACTIVE', text: 'Internal systems that connect tasks and make room for creative work.' },
+  ] },
+  work: { label: 'Selected work', title: 'SOME THINGS\nWE’VE BUILT.', cta: 'View all work', view: 'View project', featured: 'Featured', items: [
+    { slug: 'ctrlb', name: 'CTRLB', category: 'WEB / AUDIOVISUAL', text: 'A digital presence for an audiovisual studio. Content, services and a portfolio with its own rhythm.' },
+    { slug: 'teddy-barber-studio', name: 'Teddy Barber Studio', category: 'WEB / BRAND', text: 'A barber studio’s identity, brought to the web with essential information and an urban sensibility.' },
+    { slug: 'grafik2', name: 'Grafik2.es', category: 'WEB', text: 'A portfolio website with clean interfaces, photography and editorial presentation.' },
+  ] },
+  capabilities: { label: 'Capabilities', title: 'FROM FIRST SKETCH\nTO WORKING SYSTEM.', tools: 'Toolkit', related: 'Related work', items: [
+    { name: 'Creative development', text: 'Ideas translated into expressive, useful digital experiences.', tools: 'React / TypeScript / CSS', related: 'CTRLB' },
+    { name: 'Web design', text: 'Structure, hierarchy and visual direction that make a website feel like your brand.', tools: 'Layouts / Prototypes / Design systems', related: '' },
+    { name: 'Frontend', text: 'Responsive interfaces built for real screens, real content and real people.', tools: 'Next.js / React / Accessibility', related: 'MatosDev.xyz' },
+    { name: 'Brand systems', text: 'A consistent visual language across digital touchpoints.', tools: 'Typography / Color / Components', related: '' },
+    { name: 'Content', text: 'Digital content with a clear message and a recognizable visual voice.', tools: 'Art direction / Editorial / Social', related: '' },
+    { name: 'Automation', text: 'Connect recurring tasks so your team can focus on the work that matters.', tools: 'Workflows / Events / Integrations', related: 'MatosDev Automation' },
+    { name: 'Product development', text: 'From a specific problem to a product people can use every day.', tools: 'Prototyping / Interfaces / Iteration', related: 'Monexity' },
+    { name: 'API / Integrations', text: 'Make separate tools work together as one connected system.', tools: 'HTTP / APIs / Webhooks', related: '' },
+  ] },
+  services: { label: 'Services', title: 'HOW WE CAN\nWORK TOGETHER.', cta: 'Discuss your project', from: 'From $150', custom: 'Custom', discuss: 'Discuss this service', items: [
+    { name: 'Landing Pages', text: 'One focused page, built around one clear goal.' },
+    { name: 'Business Websites', text: 'A complete digital home for your business, services and brand.' },
+    { name: 'E-commerce', text: 'A shopping experience that connects your products with your customers.' },
+    { name: 'Branding', text: 'A visual identity with a system behind it.' },
+    { name: 'Social Media', text: 'A coherent presence across the channels your audience uses.' },
+    { name: 'Content', text: 'Visual and editorial material designed for your digital presence.' },
+    { name: 'Automation', text: 'Connected workflows for repetitive parts of your operation.' },
+  ] },
+  console: { label: 'System', title: 'LESS FRICTION.\nMORE BUILDING.', text: 'The studio, in a few commands.', accessible: 'Studio build console' },
+  lab: { label: 'Lab', title: 'WE BUILD\nOUR OWN THINGS TOO.', cta: 'Enter the lab', items: [
+    { name: 'Monexity', type: 'PRODUCT / LIVE', text: 'A product for the everyday work of running a small business.' },
+    { name: 'Internal Automation', type: 'INTERNAL TOOL', text: 'Tools we build for our own processes. The workings stay in the studio.' },
+    { name: 'Experiments', type: 'EXPERIMENTAL', text: 'A space to explore interfaces, motion and new ways to build.' },
+  ] },
+  thinking: { label: 'How we think', title: 'GOOD WORK\nHAS A PROCESS.', steps: [
+    { name: 'Understand', text: 'Start with the problem. Ask what needs to change, who it is for and what success should look like.' },
+    { name: 'Build', text: 'Give the idea a structure. Connect design and development, test it, and refine the parts that matter.' },
+    { name: 'Ship', text: 'Put it into the world. Learn from actual use and keep improving.' },
+  ], problem: 'Problem', people: 'People', direction: 'Direction', interface: 'Interface', system: 'System', code: 'Illustrative development sequence' },
+  studio: { label: 'Studio', title: 'SMALL TEAM.\nBIG IDEAS.', text: 'MatosDev is an independent creative development studio based in Panama. We bring design, development and systems together to help brands move differently. Established in January 2026.', cta: 'Tell us your idea' },
+  whatWeDo: { label: 'What we do', capabilities: 'Capabilities', capabilitiesNote: 'What we know how to do', services: 'Services', servicesNote: 'What you can hire' },
+  whatWeBuild: { label: 'What we’re building' },
+  howWeWork: { label: 'How we work' },
+  notes: { label: 'Notes', title: 'THINGS WE’VE\nLEARNED BUILDING.', preview: 'Topic preview', cta: 'Explore resources', items: [
+    { title: 'Landing page or full website?', text: 'One goal or a broader presence: choosing a structure around what your business needs.' },
+    { title: 'The anatomy of an e-commerce', text: 'Catalog, product, cart and checkout. The pieces that shape a shopping experience.' },
+    { title: 'What makes a website feel professional?', text: 'Hierarchy, consistency and care in the details, beyond a good first impression.' },
+  ] },
+  final: { title: 'HAVE SOMETHING\nIN MIND?', line: 'LET’S BUILD IT.' },
+  footer: { navigation: 'Explore', connect: 'Connect', socialPending: 'Social profiles — links to follow', operational: 'All systems operational', email: 'Email' },
+};

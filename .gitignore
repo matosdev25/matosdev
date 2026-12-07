@@ -1,8 +1,12 @@
 # dependencies
 node_modules/
+.backups/
 
 # next
 .next/
+.next-verify/
+.next-before-i18n/
+*.tsbuildinfo
 out/
 
 # production
@@ -27,3 +31,5 @@ pnpm-debug.log*
 
 # mac
 .DS_Store
+._*
+**/._*
