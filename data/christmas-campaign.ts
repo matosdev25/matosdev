@@ -4,6 +4,7 @@ import { siteEmail } from "./site";
 
 export const christmasCampaign = {
   year: 2026,
+  id: "christmas_drop_2026",
   endsAt: "2027-01-05",
   phoneDisplay: "+507 6191-2312",
   phoneE164: "50761912312",
@@ -15,8 +16,8 @@ export const christmasCampaign = {
   ],
   images: christmasImages,
   offers: [
-    { id: "website", price: "$84.99", icon: "website" },
-    { id: "redesign", price: "$49.99", icon: "redesign" },
+    { id: "website", service: "web_development", price: "$84.99", icon: "website" },
+    { id: "redesign", service: "web_redesign", price: "$49.99", icon: "redesign" },
   ],
   projects: [
     { name: "CTRLB", image: "/assets/projects/ctrlb/site-preview.webp", url: "https://www.ctrlb.net/", type: { es: "Estudio audiovisual", en: "Audiovisual studio" } },
@@ -54,10 +55,10 @@ const copy = {
     services: {
       label: "Nuestros servicios", title: "Ideas que se ven.\nSistemas que funcionan.", intro: "Diseño, desarrollo y contenido con una misma dirección: hacer que tu marca se sienta propia en cada pantalla.", action: "Hablemos de esto",
       items: [
-        { title: "Desarrollo web", text: "Sitios y experiencias digitales con estructura clara, personalidad y atención a cada pantalla.", meta: "Diseño / Código / Responsive" },
-        { title: "Branding e identidad visual", text: "Una dirección visual reconocible que conecta lo que dices con cómo te ven.", meta: "Concepto / Identidad / Sistema" },
-        { title: "Producción audiovisual", text: "Imagen y movimiento para contar lo que hace única a tu marca.", meta: "Dirección / Video / Fotografía" },
-        { title: "Gestión de redes sociales", text: "Contenido y consistencia visual para que cada publicación sea parte de una historia mayor.", meta: "Contenido / Diseño / Canales" },
+        { id: "web_development", title: "Desarrollo web", text: "Sitios y experiencias digitales con estructura clara, personalidad y atención a cada pantalla.", meta: "Diseño / Código / Responsive" },
+        { id: "branding", title: "Branding e identidad visual", text: "Una dirección visual reconocible que conecta lo que dices con cómo te ven.", meta: "Concepto / Identidad / Sistema" },
+        { id: "audiovisual_production", title: "Producción audiovisual", text: "Imagen y movimiento para contar lo que hace única a tu marca.", meta: "Dirección / Video / Fotografía" },
+        { id: "social_media_management", title: "Gestión de redes sociales", text: "Contenido y consistencia visual para que cada publicación sea parte de una historia mayor.", meta: "Contenido / Diseño / Canales" },
       ],
     },
     portfolio: { label: "Portafolio", titleFirst: "Proyectos", titleAccent: "reales.", description: "Una selección de sitios y productos que puedes abrir, recorrer y comprobar por ti mismo.", link: "Visitar proyecto" },
@@ -103,10 +104,10 @@ const copy = {
     services: {
       label: "Our services", title: "Ideas you can see.\nSystems that work.", intro: "Design, development and content moving in one direction: making your brand feel like itself on every screen.", action: "Let's talk about it",
       items: [
-        { title: "Web development", text: "Sites and digital experiences with clear structure, personality and care for every screen.", meta: "Design / Code / Responsive" },
-        { title: "Branding and visual identity", text: "A recognizable visual direction that connects what you say with how people see you.", meta: "Concept / Identity / System" },
-        { title: "Audiovisual production", text: "Image and motion to show what makes your brand distinct.", meta: "Direction / Video / Photography" },
-        { title: "Social media management", text: "Content and visual consistency so every post belongs to a larger story.", meta: "Content / Design / Channels" },
+        { id: "web_development", title: "Web development", text: "Sites and digital experiences with clear structure, personality and care for every screen.", meta: "Design / Code / Responsive" },
+        { id: "branding", title: "Branding and visual identity", text: "A recognizable visual direction that connects what you say with how people see you.", meta: "Concept / Identity / System" },
+        { id: "audiovisual_production", title: "Audiovisual production", text: "Image and motion to show what makes your brand distinct.", meta: "Direction / Video / Photography" },
+        { id: "social_media_management", title: "Social media management", text: "Content and visual consistency so every post belongs to a larger story.", meta: "Content / Design / Channels" },
       ],
     },
     portfolio: { label: "Portfolio", titleFirst: "Real", titleAccent: "projects.", description: "A selection of sites and products you can open, explore and check for yourself.", link: "Visit project" },

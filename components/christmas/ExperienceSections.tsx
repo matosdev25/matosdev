@@ -18,7 +18,7 @@ export function Services({ locale, copy }: { locale: Locale; copy: Copy }) {
   return <section className="xmas-services xmas-section" id="services" aria-labelledby="xmas-services-title"><div className="xmas-wrap">
     <div className="xmas-section-heading"><div><SectionLabel>{content.label}</SectionLabel><h2 id="xmas-services-title">{content.title}</h2></div><p>{content.intro}</p></div>
     <div className="xmas-service-grid">{content.items.map((service, index) => <article className={`xmas-service xmas-service--${index + 1}`} key={service.title}>
-      <span className="xmas-service-index">0{index + 1} / 04</span><ServiceSculpture index={index} /><div className="xmas-service-content"><h3>{service.title}</h3><p>{service.text}</p><small>{service.meta}</small></div><a href={christmasServiceWhatsApp(locale, index)} target="_blank" rel="noopener noreferrer" aria-label={`${content.action}: ${service.title}`}><span>{content.action}</span><ArrowIcon /></a>
+      <span className="xmas-service-index">0{index + 1} / 04</span><ServiceSculpture index={index} /><div className="xmas-service-content"><h3>{service.title}</h3><p>{service.text}</p><small>{service.meta}</small></div><a href={christmasServiceWhatsApp(locale, index)} data-whatsapp-service={service.id} target="_blank" rel="noopener noreferrer" aria-label={`${content.action}: ${service.title}`}><span>{content.action}</span><ArrowIcon /></a>
     </article>)}</div>
   </div></section>;
 }
