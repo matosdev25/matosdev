@@ -1,4 +1,4 @@
-export const analyticsContainer = "GTM-PJV9B667";
+export const analyticsContainer = "GTM-MRX6M4BX";
 export const analyticsPreferenceKey = "matosdev-analytics-consent";
 export const analyticsPreferenceEvent = "matosdev:analytics-consent";
 
